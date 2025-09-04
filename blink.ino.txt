@@ -1,0 +1,12 @@
+int led = 8;          // Tell Arduino: LED is connected to Pin 8
+
+void setup() {
+  pinMode(led, OUTPUT);   // Set pin 8 as OUTPUT
+}
+
+void loop() {
+  digitalWrite(led, HIGH); // LED ON
+  delay(1000);             // wait 1 sec
+  digitalWrite(led, LOW);  // LED OFF
+  delay(1000);             // wait 1 sec
+}
